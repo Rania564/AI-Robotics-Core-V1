@@ -1,0 +1,382 @@
+(kicad_sch
+	(version 20260629)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "631f5730-8d6c-4cac-9ef5-99dd0f7959e7")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 208.28 106.68)
+		(size 62.23 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "541cfc47-facc-42c2-96ba-d82444761998")
+		(property "Sheetname" "Diagnostics"
+			(at 208.28 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Diagnostics.kicad_sch"
+			(at 208.28 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 101.6)
+		(size 64.77 52.07)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7b1f3705-029e-4e71-baa6-89ebfd63c1b9")
+		(property "Sheetname" "GroveVision"
+			(at 15.24 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GroveVision.kicad_sch"
+			(at 15.24 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 92.71 165.1)
+		(size 69.85 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "86f54566-9cb5-4304-80be-eb7d834033ae")
+		(property "Sheetname" "Motor"
+			(at 92.71 164.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor.kicad_sch"
+			(at 92.71 193.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 100.33)
+		(size 96.52 54.61)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9424afc4-a207-49e6-b80a-f68eb727c2c4")
+		(property "Sheetname" "ESP32"
+			(at 87.63 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP32.kicad_sch"
+			(at 87.63 155.5246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 191.77 22.86)
+		(size 83.82 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "abe5f503-b510-45e7-9cb6-a3f9b384c14a")
+		(property "Sheetname" "IO"
+			(at 191.77 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IO.kicad_sch"
+			(at 191.77 79.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 162.56)
+		(size 66.04 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b4e3d6d0-caf8-4ae4-82ff-c9c494af7b8b")
+		(property "Sheetname" "Servo"
+			(at 16.51 161.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Servo.kicad_sch"
+			(at 16.51 192.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 20.32)
+		(size 95.25 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cea622b8-019b-40d4-8287-b36fd1455695")
+		(property "Sheetname" "Power"
+			(at 87.63 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 87.63 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 21.59)
+		(size 63.5 63.5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f30899ef-bdc4-49fb-ba7e-2bd6dc1cdc31")
+		(property "Sheetname" "USB_C"
+			(at 15.24 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_C.kicad_sch"
+			(at 15.24 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AI_Robotics_Core_V1"
+				(path "/631f5730-8d6c-4cac-9ef5-99dd0f7959e7"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
